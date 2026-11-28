@@ -1,0 +1,9 @@
+#profile-update-interval: 1
+#profile-title: WVFPARSERS
+#support-url: https://t.me/wildVF
+#profile-web-page-url: https://t.me/wildVF
+#routing-enable: 5 
+#announce: Сборка конфигов @wildVF всех рады видеть в нашем форуме.
+# Приятного использования
+hysteria2://a35c508f-4d5d-4531-842e-6e9d43c762c0@13.143.189.80:4444?insecure=1&sni=pl3.nexfile.net&alpn=h3#%F0%9F%87%BA%F0%9F%87%B8%20%5BUS%5D%20%D0%A1%D0%A8%D0%90%20VFPARSER
+hysteria2://a35c508f-4d5d-4531-842e-6e9d43c762c0@13.143.189.101:4444?insecure=1&sni=pl1.nexfile.net&alpn=h3#%F0%9F%87%BA%F0%9F%87%B8%20%5BUS%5D%20%D0%A1%D0%A8%D0%90%20VFPARSER
