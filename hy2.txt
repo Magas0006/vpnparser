@@ -5,5 +5,4 @@
 #routing-enable: 5 
 #announce: Сборка конфигов @wildVF всех рады видеть в нашем форуме.
 # Приятного использования
-hysteria2://a35c508f-4d5d-4531-842e-6e9d43c762c0@13.143.189.80:4444?insecure=1&sni=pl3.nexfile.net&alpn=h3#%F0%9F%87%BA%F0%9F%87%B8%20%5BUS%5D%20%D0%A1%D0%A8%D0%90%20VFPARSER
-hysteria2://a35c508f-4d5d-4531-842e-6e9d43c762c0@13.143.189.101:4444?insecure=1&sni=pl1.nexfile.net&alpn=h3#%F0%9F%87%BA%F0%9F%87%B8%20%5BUS%5D%20%D0%A1%D0%A8%D0%90%20VFPARSER
+hysteria2://4DXFS7ISTJyEd_uo6X1DGx596keaf1F5@45.15.146.40:20?insecure=1&sni=ggg.aydym.website&alpn=h3#%F0%9F%87%A8%F0%9F%87%BE%20%5BCY%5D%20%D0%9A%D0%B8%D0%BF%D1%80%20VFPARSER
